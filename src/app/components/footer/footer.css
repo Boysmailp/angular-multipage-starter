@@ -1,0 +1,9 @@
+.social-link {
+  color: #9ca3af;
+  transition: color 0.25s ease, transform 0.25s ease;
+}
+
+.social-link:hover {
+  color: #ffffff;
+  transform: translateY(-2px);
+}
